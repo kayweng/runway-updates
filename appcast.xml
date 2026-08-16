@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Runway Updates</title>
+    <link>https://raw.githubusercontent.com/kayweng/runway-updates/updates/appcast.xml</link>
+    <description>Runway updates</description>
+    <language>en</language>
+    <item>
+      <title>Runway 1.0.2</title>
+      <description>&lt;pre&gt;**Full Changelog**: https://github.com/kayweng/runway-updates/commits/v1.0.2&lt;/pre&gt;</description>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/kayweng/runway-updates/releases/download/v1.0.2/Runway-v1.0.2.dmg" length="5929624" type="application/octet-stream" sparkle:edSignature="59JuTfC6Cst20kl/eRI+xIf3Y4jEw9i5Lhq6ZwtGsN0WperpI1ym9BalX+/9qe4a2gfYqjAqV9wROQZxT5JtBw==" />
+    </item>
+  </channel>
+</rss>
