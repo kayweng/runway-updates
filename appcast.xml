@@ -6,6 +6,18 @@
     <description>Runway updates</description>
     <language>en</language>
     <item>
+      <title>Runway 1.0.4</title>
+      <description>&lt;pre&gt;### Fixed
+
+- DeepSeek now uses its supplied full-color brand icon consistently in the app and widget, with refined widget spacing.
+- Claude accounts that require reconnection now show the appropriate Claude Code or browser sign-in recovery flow, including refresh progress and errors.
+- Widgets now display only the two providers with the highest usage percentages so provider details remain fully visible.&lt;/pre&gt;</description>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/kayweng/runway-updates/releases/download/v1.0.4/Runway-v1.0.4.dmg" length="5781773" type="application/octet-stream" sparkle:edSignature="aAfyydUfN3cso7q8XORO5H1d39uauDcolpEsg/WG757YE56hgxpkmKuKrB57YMdXN9jRUKH/HRlsiZ2xu+p1DQ==" />
+    </item>
+    <item>
       <title>Runway 1.0.2</title>
       <description>&lt;pre&gt;**Full Changelog**: https://github.com/kayweng/runway-updates/commits/v1.0.2&lt;/pre&gt;</description>
       <sparkle:version>3</sparkle:version>
