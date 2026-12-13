@@ -6,6 +6,35 @@
     <description>Runway updates</description>
     <language>en</language>
     <item>
+      <title>Runway 1.3.0</title>
+      <description>&lt;pre&gt;### Added
+
+- The Add provider page now lists every provider, with the ones you haven&amp;#x27;t connected first. Connected providers stay in the list with a Manage button, so you can add another key or reporting credential, or reconnect a session, from the same page.
+- You can now sign out of the Codex and Gemini CLI sessions from Runway. Sign Out stops Runway from reading that login and shows the provider as not connected until you press Connect; the CLI itself stays logged in. Claude Code&amp;#x27;s session already had Disconnect.
+- You can connect several API keys to one provider, one per project or account, each with its own label. The first key is free; extra keys need Pro, up to 3 per provider. Balances and spend are added together per currency, with a per-key breakdown, and budget limits are shown per key and never averaged. Reporting credentials work the same way.
+- The new Runway brand mark now appears in the dashboard sidebar and the menu bar popover header. It is drawn from the design file&amp;#x27;s shapes, so it stays sharp at any size.
+
+### Changed
+
+- The Planner is one page. Quick session is the main card, Capacity schedule sits below it and opens in place with Build a schedule, and Workflows moved behind an Advanced row. The Quick session / Capacity schedule / Workflow switch is gone.
+- Sessions now lives inside Projects. Open a project to see its sessions, or switch to Recent sessions for one list across every project. The separate Sessions sidebar page is gone.
+- The Codex and Gemini Subscription blocks now show which CLI login Runway is using: the masked account email, the plan when the login file includes it, and the file it comes from, with Sign Out always on the right. Runway reads these locally and never sends them anywhere. When no CLI login is found, the block tells you the command to run.
+- The Claude Subscription block no longer has a Refresh Usage button. It shows which credential is connected, with its plan, and one action: Sign Out for the Claude sign-in or Disconnect for the Claude Code session.
+- The provider setup sheet follows the v3 design: a larger header with an outlined connection status, one recessed block each for Subscription, Standard API key and Advanced reporting, outlined key fields, and a full-width Done button.
+- Settings are now pages inside the dashboard instead of a separate window. General, Accounts and Runway Pro sit behind a switcher at the top of the Settings page, and Add provider has its own page. The sidebar highlights the page you are on, and the popover&amp;#x27;s gear, Cmd+, and every Unlock or Reconnect button open the right page.
+- Settings → General is laid out as two columns of cards (Application, Notifications, Software update, About Runway) with pill toggles and menu selects, as in the design. &amp;quot;Updated … ago&amp;quot; and Refresh now sit in the dashboard&amp;#x27;s top bar on every page.
+- API key, reporting credential and licence key fields stay masked by default but now have an eye button to show or hide what you pasted. The field masks itself again once it is cleared.
+- The Appearance setting now applies to the whole app, so switching from Dark back to System no longer leaves the dashboard half dark and half light.
+- Text and icons on green buttons, toggles and tiles are now white in light mode, so labels such as &amp;quot;Sign in with Claude&amp;quot; are easy to read. Dark mode keeps its dark ink on the bright lime.
+- Provider accounts are listed as rows with a clear Connect or Manage button, matching the updated design.
+- Provider tiles use each provider&amp;#x27;s brand colour from the updated design: OpenAI green, DeepSeek blue and Moonshot / Kimi slate. Claude keeps its orange.
+- `DESIGN.md` records the provider brand colours and the logo&amp;#x27;s navy, mid-blue and sky-blue palette.&lt;/pre&gt;</description>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/kayweng/runway-updates/releases/download/v1.3.0/Runway-v1.3.0.dmg" length="5825100" type="application/octet-stream" sparkle:edSignature="eENx65eI2MIPhUvdv+H/BDy14yVLSVJb0n62UpbN20jdNZNeNKTPVnXud3ib25M/fHCI/PKAYTUzCb6RYce2DQ==" />
+    </item>
+    <item>
       <title>Runway 1.2.0</title>
       <description>&lt;pre&gt;### Added
 
