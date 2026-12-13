@@ -6,6 +6,23 @@
     <description>Runway updates</description>
     <language>en</language>
     <item>
+      <title>Runway 1.2.0</title>
+      <description>&lt;pre&gt;### Added
+
+- Runway Pro now keeps a local history of every provider limit window and shows each provider&amp;#x27;s daily peak usage on its page, with CSV and JSON export. Readings are stored on this Mac for 90 days and contain no keys or account details.
+- Settings → General now has an Appearance option to use Light, Dark or follow your Mac. It applies to the dashboard, the menu bar popover and Settings.
+
+### Changed
+
+- The dashboard window now uses a left sidebar instead of the top tab bar. Destinations are grouped into Monitor, Analytics and Plan, and each connected provider has its own page with its live limit or balance in the sidebar. The Overview shows connected providers, the tightest limit, API balances, a provider table with 5-hour and weekly bars, and what needs attention. A Pro marker shows which destinations a free account cannot open, and Settings is pinned at the bottom.
+- Provider pages in the dashboard now open with a header showing the provider, its connection status and where its data comes from (account login, local transcripts, API key or admin key), and end with a &amp;quot;What Runway can show&amp;quot; list that says plainly what each provider&amp;#x27;s official API does not expose.
+- Restyled the provider pages, Projects, Sessions, Model ranking, Planner, Workflows, Pro and licence screens with the Fuel Gauge look: lime accent and amber/red health colours in place of indigo and blue, flat cards with hairline outlines, lime primary buttons, slim progress bars and large numerals on provider limits.&lt;/pre&gt;</description>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/kayweng/runway-updates/releases/download/v1.2.0/Runway-v1.2.0.dmg" length="5664893" type="application/octet-stream" sparkle:edSignature="xeRP6uJSY2LaVI0nZlwkc4ORFDc052gKE6N55kzZV0jXZcpzwS1+BX+CcKwvV03VlL1IJ/YukiDgvQwSCK4sAA==" />
+    </item>
+    <item>
       <title>Runway 1.1.1</title>
       <description>&lt;pre&gt;**Full Changelog**: https://github.com/kayweng/runway-updates/commits/v1.1.1&lt;/pre&gt;</description>
       <sparkle:version>8</sparkle:version>
