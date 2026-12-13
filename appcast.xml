@@ -6,6 +6,21 @@
     <description>Runway updates</description>
     <language>en</language>
     <item>
+      <title>Runway 1.1.0</title>
+      <description>&lt;pre&gt;### Added
+
+- Runway Pro: a Spend section on the Claude Code card with a daily cost chart, token mix, and cost by model for 7, 14, or 30 days, plus month-to-date and projected month spend, all from local Claude Code transcripts.
+
+### Fixed
+
+- The menu bar popover no longer leaves a transparent gap between the menu bar
+  and the Runway panel.&lt;/pre&gt;</description>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/kayweng/runway-updates/releases/download/v1.1.0/Runway-v1.1.0.dmg" length="5484732" type="application/octet-stream" sparkle:edSignature="492cjLTcAG7pLEFzsGnmTNY8FEDAF35r1QJlVqqglBKD/cCxXp1a4MQk6icxwEsesmSgQClVlI2hOMFm09onBQ==" />
+    </item>
+    <item>
       <title>Runway 1.0.5</title>
       <description>&lt;pre&gt;**Full Changelog**: https://github.com/kayweng/runway-updates/commits/v1.0.5&lt;/pre&gt;</description>
       <sparkle:version>6</sparkle:version>
