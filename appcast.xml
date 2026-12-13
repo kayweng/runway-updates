@@ -6,6 +6,14 @@
     <description>Runway updates</description>
     <language>en</language>
     <item>
+      <title>Runway 1.1.1</title>
+      <description>&lt;pre&gt;**Full Changelog**: https://github.com/kayweng/runway-updates/commits/v1.1.1&lt;/pre&gt;</description>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/kayweng/runway-updates/releases/download/v1.1.1/Runway-v1.1.1.dmg" length="5505763" type="application/octet-stream" sparkle:edSignature="ehsfI/FOLscaC1WtvjlpR8HaUo8zSA/gG8WmgTg8V4PxXCgMDZgI64gevzUJk3Msj6qqvh6Ic0D+tRJT9vyiAg==" />
+    </item>
+    <item>
       <title>Runway 1.1.0</title>
       <description>&lt;pre&gt;### Added
 
