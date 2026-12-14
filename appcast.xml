@@ -6,6 +6,16 @@
     <description>Runway updates</description>
     <language>en</language>
     <item>
+      <title>Runway 1.4.0</title>
+      <description>&lt;pre&gt;### Added
+
+- The Claude and OpenAI pages now show a Top coding models card: the three best models on Arena&amp;#x27;s WebDev leaderboard, with a tag on the ones you used through that provider and a link to the full ranking. It reads the ranking Runway already downloads once a day, so it adds no new network request.&lt;/pre&gt;</description>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/kayweng/runway-updates/releases/download/v1.4.0/Runway-v1.4.0.dmg" length="5858432" type="application/octet-stream" sparkle:edSignature="AfNwyeh4GhSEh7naD6XA3QJoc89xSAKWGyPBklnNCF8LwR7kUUjbqXdPIYSiGvn2i5qcUv8B+qshifgJIrVsAA==" />
+    </item>
+    <item>
       <title>Runway 1.3.0</title>
       <description>&lt;pre&gt;### Added
 
