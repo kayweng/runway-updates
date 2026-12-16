@@ -6,6 +6,17 @@
     <description>Runway updates</description>
     <language>en</language>
     <item>
+      <title>Runway 1.4.1</title>
+      <description>&lt;pre&gt;### Fixed
+
+
+- Aligned Google Gemini and other providers without usage data with the rest of the menu bar list.&lt;/pre&gt;</description>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/kayweng/runway-updates/releases/download/v1.4.1/Runway-v1.4.1.dmg" length="5858052" type="application/octet-stream" sparkle:edSignature="h4I8uYofDGQ5myZF4mOGTV/7ednoghwFQzwwn+wy9dAYaEiOAaFeHhqxjP/j6BBMxEwDJn0WgLmQ3Y7WoRDlBA==" />
+    </item>
+    <item>
       <title>Runway 1.4.0</title>
       <description>&lt;pre&gt;### Added
 
